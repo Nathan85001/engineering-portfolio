@@ -1,0 +1,8 @@
+NATHAN ROMANY FARES | INTERACTIVE ENGINEERING PORTFOLIO
+
+Extract the entire ZIP and open index.html in Chrome or Edge.
+Keep the assets folder next to index.html. No server, installation,
+external scripts or web fonts are required. The case study tabs,
+image zoom, workflow explorer and navigation work offline.
+External GitHub/LinkedIn links require internet; phone and email links
+require an appropriate local app. The original PDF is optional.
